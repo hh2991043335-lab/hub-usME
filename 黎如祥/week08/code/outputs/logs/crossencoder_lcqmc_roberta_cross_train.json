@@ -1,0 +1,90 @@
+{
+  "method": "crossencoder_lcqmc_roberta_cross",
+  "argv": [
+    "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\crossencoder\\train.py",
+    "--data_dir",
+    "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\lcqmc2afqmc",
+    "--bert_path",
+    "D:\\Env\\models\\chinese-roberta-wwm-ext",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--max_length",
+    "128",
+    "--seed",
+    "42",
+    "--tag",
+    "lcqmc_roberta_cross"
+  ],
+  "args": {
+    "bert_path": "D:\\Env\\models\\chinese-roberta-wwm-ext",
+    "data_dir": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\lcqmc2afqmc",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "lcqmc_roberta_cross",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 16:19:28",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.404243,
+      "epoch_time_s": 300.6,
+      "val_acc": 0.668906,
+      "val_f1_weighted": 0.62703,
+      "val_f1_pos": 0.274251,
+      "train_acc": 0.795533,
+      "lr": 1.481247532570075e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.233076,
+      "epoch_time_s": 251.9,
+      "val_acc": 0.668906,
+      "val_f1_weighted": 0.631483,
+      "val_f1_pos": 0.292224,
+      "train_acc": 0.906633,
+      "lr": 7.406237662850375e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.186585,
+      "epoch_time_s": 244.7,
+      "val_acc": 0.675162,
+      "val_f1_weighted": 0.632154,
+      "val_f1_pos": 0.280287,
+      "train_acc": 0.9282,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 798.7,
+  "finished": true,
+  "train_elapsed_s": 797.2,
+  "best_epoch": 3,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.6322,
+  "ckpt": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\outputs\\checkpoints\\crossencoder_lcqmc_roberta_cross_best.pt",
+  "peak_gpu_mb": 1453.6
+}
