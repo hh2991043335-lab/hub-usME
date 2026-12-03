@@ -1,0 +1,48 @@
+{
+  "method": "biencoder_cosine_lcqmc_bert_to_afqmc",
+  "argv": [
+    "biencoder/evaluate.py",
+    "--ckpt",
+    "outputs/checkpoints/biencoder_cosine_lcqmc_bert_best.pt",
+    "--data_dir",
+    "d:\\BaiduNetdiskDownload\\Agent开发学习资料\\第八周 匹配任务\\week8-文本匹配\\week8-文本匹配\\code\\data\\afqmc",
+    "--bert_path",
+    "d:\\BaiduNetdiskDownload\\Agent开发学习资料\\pretrain_models\\bert-base-chinese",
+    "--device",
+    "xpu",
+    "--tag",
+    "lcqmc_bert_to_afqmc"
+  ],
+  "args": {
+    "ckpt": "outputs/checkpoints/biencoder_cosine_lcqmc_bert_best.pt",
+    "data_dir": "d:\\BaiduNetdiskDownload\\Agent开发学习资料\\第八周 匹配任务\\week8-文本匹配\\week8-文本匹配\\code\\data\\afqmc",
+    "bert_path": "d:\\BaiduNetdiskDownload\\Agent开发学习资料\\pretrain_models\\bert-base-chinese",
+    "device": "xpu",
+    "batch_size": 64,
+    "max_length": 64,
+    "split": "validation",
+    "search_threshold": false,
+    "tag": "lcqmc_bert_to_afqmc"
+  },
+  "env": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 17:43:58",
+    "torch": "2.15.0+xpu",
+    "cuda_available": false,
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 9.69,
+  "metrics": {
+    "accuracy": 0.651297,
+    "f1_weighted": 0.631435,
+    "f1_pos": 0.337879,
+    "auc": 0.586382,
+    "threshold": 0.85,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "D:\\BaiduNetdiskDownload\\Agent开发学习资料\\第八周 匹配任务\\week8-文本匹配\\week8-文本匹配\\code\\outputs\\checkpoints\\biencoder_cosine_lcqmc_bert_best.pt",
+  "loss": "cosine",
+  "threshold_source": "checkpoint"
+}

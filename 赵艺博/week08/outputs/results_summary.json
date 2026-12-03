@@ -1,0 +1,40 @@
+{
+  "evals": {
+    "biencoder_cosine_lcqmc_bert_indomain_eval.json": {
+      "accuracy": 0.732902,
+      "f1_weighted": 0.732371,
+      "f1_pos": 0.744318,
+      "auc": 0.811871,
+      "threshold": 0.85,
+      "n_samples": 8802
+    },
+    "biencoder_cosine_lcqmc_bert_to_afqmc_eval.json": {
+      "accuracy": 0.651297,
+      "f1_weighted": 0.631435,
+      "f1_pos": 0.337879,
+      "auc": 0.586382,
+      "threshold": 0.85,
+      "n_samples": 4316
+    },
+    "biencoder_cosine_lcqmc_roberta_indomain_eval.json": {
+      "accuracy": 0.757328,
+      "f1_weighted": 0.757155,
+      "f1_pos": 0.763665,
+      "auc": 0.836507,
+      "threshold": 0.89,
+      "n_samples": 8802
+    },
+    "crossencoder_lcqmc_bert_indomain_eval.json": {
+      "accuracy": 0.798,
+      "f1_weighted": 0.797537,
+      "f1_pos": 0.807242,
+      "n_samples": 8802
+    },
+    "crossencoder_lcqmc_bert_to_afqmc_eval.json": {
+      "accuracy": 0.654773,
+      "f1_weighted": 0.623131,
+      "f1_pos": 0.292498,
+      "n_samples": 4316
+    }
+  }
+}
