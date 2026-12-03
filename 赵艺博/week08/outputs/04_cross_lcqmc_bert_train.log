@@ -1,0 +1,27 @@
+设备: xpu
+BERT 层数: 4  Epochs: 3  Batch size: 32
+
+DataLoader 构建中...
+  train :  30,000 条,   938 batch
+  val   :   8,802 条,   276 batch
+  test  :  12,500 条,   391 batch
+
+构建模型...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|##########| 71/71 [00:00<00:00, 1955.90it/s]
+模型: CrossEncoder (layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+总训练步数: 2814  Warmup 步数: 281
+Epoch 1/3 | train_loss=0.3908 train_acc=0.8135 | val_acc=0.7731 val_f1=0.7715 val_f1_pos=0.7908 | 87s
+  ✓ 新最优模型已保存 → d:\BaiduNetdiskDownload\Agent开发学习资料\第八周 匹配任务\week8-文本匹配\week8-文本匹配\code\outputs\checkpoints\crossencoder_lcqmc_bert_best.pt  (weighted_f1=0.7715)
+Epoch 2/3 | train_loss=0.2414 train_acc=0.9024 | val_acc=0.7873 val_f1=0.7862 val_f1_pos=0.8019 | 86s
+  ✓ 新最优模型已保存 → d:\BaiduNetdiskDownload\Agent开发学习资料\第八周 匹配任务\week8-文本匹配\week8-文本匹配\code\outputs\checkpoints\crossencoder_lcqmc_bert_best.pt  (weighted_f1=0.7862)
+Epoch 3/3 | train_loss=0.1883 train_acc=0.9274 | val_acc=0.7980 val_f1=0.7975 val_f1_pos=0.8072 | 86s
+  ✓ 新最优模型已保存 → d:\BaiduNetdiskDownload\Agent开发学习资料\第八周 匹配任务\week8-文本匹配\week8-文本匹配\code\outputs\checkpoints\crossencoder_lcqmc_bert_best.pt  (weighted_f1=0.7975)
+[log] 训练总结 → outputs\logs\crossencoder_lcqmc_bert_train.json
+[log] 逐步曲线 → outputs\logs\crossencoder_lcqmc_bert_steps.jsonl
+[log] 控制台日志 → outputs\logs\crossencoder_lcqmc_bert_console.log
+
+训练完成。最优 weighted_f1=0.7975（epoch 3）
+最优 checkpoint → d:\BaiduNetdiskDownload\Agent开发学习资料\第八周 匹配任务\week8-文本匹配\week8-文本匹配\code\outputs\checkpoints\crossencoder_lcqmc_bert_best.pt
+
+运行评估：python crossencoder/evaluate.py --ckpt d:\BaiduNetdiskDownload\Agent开发学习资料\第八周 匹配任务\week8-文本匹配\week8-文本匹配\code\outputs\checkpoints\crossencoder_lcqmc_bert_best.pt
