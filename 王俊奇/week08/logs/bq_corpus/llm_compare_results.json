@@ -1,0 +1,714 @@
+{
+  "model": "qwen-plus",
+  "n_samples": 100,
+  "metrics": {
+    "accuracy": 0.74,
+    "precision_pos": 0.8888888888888888,
+    "recall_pos": 0.24242424242424243,
+    "f1_pos": 0.38095238095238093,
+    "n_valid": 100,
+    "n_fail": 0
+  },
+  "results": [
+    {
+      "sentence1": "你好，微粒贷还款可以用微信零钱还吗？",
+      "sentence2": "你好，我微信零钱里面有8000多，想提前还清微粒贷的款，但是点还款那里，没有零钱还款的选项，请问怎么处理？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么还款了不能再借",
+      "sentence2": "不能从零钱里面之间还款嘛？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么我的微粒贷是未通过审核？",
+      "sentence2": "为什么四次都没通过",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "新绑定一张卡，显示绑卡不成功",
+      "sentence2": "银行卡绑定不了，按键成灰色，验证码收到了，",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么微众转入不了",
+      "sentence2": "如何进行转账",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我为什么吗不能贷款",
+      "sentence2": "借钱",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "微粒贷开通/色",
+      "sentence2": "帮我开通微粒贷",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我的钱被你弄掉了",
+      "sentence2": "如果我的号被盗，里面的钱会不会被发出去",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我可以贷款吗",
+      "sentence2": "微粒贷怎么用",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "怎样关闭微粒贷款",
+      "sentence2": "如何删除微粒贷啊",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "奖品是iphone7？",
+      "sentence2": "你好，请问下我能不能参加苹果7抽奖活动呢",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我的怎么没有借款功能",
+      "sentence2": "你好没有借款功能吗？",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "再吗",
+      "sentence2": "在I不在",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "借款时间最少的选项是5个月请问我选择之后20天就能还的话是不是只需要支付20天的利息？",
+      "sentence2": "请问借款后什么时候开始算利息",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "如何获得微粒贷邀请",
+      "sentence2": "开通标准",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "什么时候钱到位。",
+      "sentence2": "钱什么时候到呀",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "逾期上征信吗？",
+      "sentence2": "我帐户没注意逾期了两次，会不会冻结我帐户？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么申请了一直没电话审核",
+      "sentence2": "电话确认需要多久",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "借钱后多久银行来电话",
+      "sentence2": "申请借款后多久能等到确认电话",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "8月22日借2万还5个月，第一期什么时候还款",
+      "sentence2": "我昨天应该还款的，忘记了，今天你们还会继续扣钱吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "一次性还清还能再借吗",
+      "sentence2": "上笔没还清可以借下笔吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "这个公众号是干什么的",
+      "sentence2": "你是什么银行",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为啥我没走微粒贷",
+      "sentence2": "那里有贷款接口",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "看不见借款记录",
+      "sentence2": "怎样取得额度",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "借不了钱的",
+      "sentence2": "个人贷有条件",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "5000额度，20个月。每月应还多少？",
+      "sentence2": "一期要还多少？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "17点之前没转入怎么办",
+      "sentence2": "下个月一起还行不行",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "哥，可以一次提前还清不",
+      "sentence2": "可以提前还清马上又价款吗？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "还没有接听电话，可以取消借款不",
+      "sentence2": "没有申请成功可以取消借款吗？",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "刚刚已经结清微粒贷的借款，能帮我发一张证明吗",
+      "sentence2": "你好我款项以还清但征信上面还有记录请问如何开具还清证明",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好我想咨询下，我要更改还款卡号，怎么操作",
+      "sentence2": "如何变换银行卡还款",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "产品安全吗？",
+      "sentence2": "如何保障投入资金的安全",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好为什么这个月没有自动还款",
+      "sentence2": "你好现在还不了款了吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "QQ上有微粒贷，为什么微信上没有微粒贷呢？",
+      "sentence2": "QQ钱包里的微粒贷和微信里的有区别吗？",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "取消订单",
+      "sentence2": "我的手机号停机了，无法验证",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么不对我开放",
+      "sentence2": "开通了但是不可以借钱？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么总是没额度",
+      "sentence2": "为什么我木有额度",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "提前还款还收利息吗",
+      "sentence2": "微粒贷提前还款还能在借吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么一直不能还款",
+      "sentence2": "为什么我已还款，但显示失败",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我用其他银行卡还这期的款怎么不可以呢？？为什么要还清才可以用其他银行卡呢？",
+      "sentence2": "用其它银行卡可还款吗",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好，能把我的微信中的微粒贷取消吗",
+      "sentence2": "通知",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "个人还款证明",
+      "sentence2": "你好，我还清贷款，能不能给我出具还清凭据",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "上个月已经借了一千元，然后这个月再借两千元，利息怎么算？",
+      "sentence2": "怎么算息",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "一期为多长时间",
+      "sentence2": "10000借一个月，一个月后还多少钱？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "从新打",
+      "sentence2": "你们就没有给我打电话",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "微粒贷有图标怎么没额度？",
+      "sentence2": "微粒贷借不到钱啊",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "在什么地方可以看到每期的还款记录",
+      "sentence2": "哪里查看每月还款记录详情",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "我的信息会不会泄露",
+      "sentence2": "想了解有风险不",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "什么时候可以借给我",
+      "sentence2": "请问全部还了以后什么时候又可以借呢？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "等待确认电话",
+      "sentence2": "你好，审核需要多久？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "取消贷款",
+      "sentence2": "我刚操作失误，我不需要贷款",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "提前还款怎么计算利息？例如我借了2万，5天之后把全部还清，",
+      "sentence2": "能提前还款一部分吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "如何填写补全身份证",
+      "sentence2": "我身份证后四位对的！可系统说是错的为何",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "多久才能提升信用度多久才能提升信用度多久才能提升信用度重要的事非得要说三遍吗",
+      "sentence2": "多久可以快速提额",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "月息是多少",
+      "sentence2": "1000的月息多少",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "不想借了也不能取消吗",
+      "sentence2": "不能提前还部分借款",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么我扣款扣不到",
+      "sentence2": "不是说17点后会扣款的",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "开通jiehuan",
+      "sentence2": ":怎么申请微粒贷",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你们不给我开通拉倒",
+      "sentence2": "'怎么开通微粒",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "不满足审批",
+      "sentence2": "您为满足微粒贷审批要求",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "绑定还款的卡已挂失，如何更换？",
+      "sentence2": "还款银行卡账户变更怎么办",
+      "label": 0,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "绑定手机号怎么更改",
+      "sentence2": "电话已更换了",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "什么时候才有微粒贷",
+      "sentence2": "余额到账",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "几号可以到",
+      "sentence2": "卡没收到款",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么我看不到微粒贷入口啊",
+      "sentence2": "微信微粒贷跟QQ是一起的吗…",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "财付通绑定银行卡",
+      "sentence2": "财付通绑定银行卡如何下载",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "什么要求",
+      "sentence2": "怎么没自动扣钱呢",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "借钱的话什么时候可以到帐",
+      "sentence2": "何时可以开通微粒贷",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么还了款显示还款失败",
+      "sentence2": "你好，我还款怎么一直是失败的",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "借款只是刷卡消费还是取现消费",
+      "sentence2": "借款是直接转银行卡里吗？可用来转账吗？提取现金吗",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "但我那个卡里面有钱的，而且已经扣了1003了",
+      "sentence2": "个人日常消费指的是什么",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么没有额度信息呢？",
+      "sentence2": "为什么我还完了现在没有额度了不是说循环借吗我从来没有预期过呀",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "取消借款申请可否",
+      "sentence2": "取消借款怎么手续",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "身份信息多次錯誤",
+      "sentence2": "我本来是受邀客户，但是在输身份信息时输错了三次，结果给我锁定了，但过了有一星期还没有解锁",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "15日还",
+      "sentence2": "15日晚一点还款行不行",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "提前还款完，可以在借款吗",
+      "sentence2": "我怎么贷不了款",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "有没有还款记录",
+      "sentence2": "查看借款还款记录",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我刚借贷了三千块钱，请问下一天的利息是多少",
+      "sentence2": "日利率",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "如何上升额度",
+      "sentence2": "有没有人工提额",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好我刚才申请了一笔贷款我该咋样取消",
+      "sentence2": "你好，刚才申请小额贷款，现在可以取消吗",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "如何降低额度",
+      "sentence2": "借款额度会下降么",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "余额提现",
+      "sentence2": "可接直接用绑定银行卡付款吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "用别的银行卡怎么还款",
+      "sentence2": "额度跟其它银行卡信息有关吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "可以在次拨打电话吗",
+      "sentence2": "可以主动打电话过去吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "微粒贷要绑定什么银行卡才能用？",
+      "sentence2": "QQ微粒贷如何解除绑定的银行卡",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "借款后多久有电话确认",
+      "sentence2": "借款后为什么没有给我打电话确实啊",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我绑定了银行卡之后，想把钱转到微众银行里面，是不是有限额的？",
+      "sentence2": "请问一下，微众转到银行卡有没有限额？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "刚才短信通知我审核失败，我想知道审核未通过原因",
+      "sentence2": "不是这个问题，我是借款过了，没通过",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "利息怎么计算，是不是本息还完就不用产生利息。",
+      "sentence2": "利息多少",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "提交的申请借款怎么还没有短信通知呢？",
+      "sentence2": "你好，我想关闭账户，要怎样办理？",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好，招商银行卡不能绑定吗？",
+      "sentence2": "为什么我的招商银行卡不能绑",
+      "label": 1,
+      "pred": 1,
+      "raw": "是"
+    },
+    {
+      "sentence1": "使用微粒贷会有短信提醒吗",
+      "sentence2": "取消关注你的服务号",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我根本就没有接到任何电话！",
+      "sentence2": "刚刚打了电话给我。我没有接到",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么没对我开放",
+      "sentence2": "微粒贷怎么开通",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "为什么我的微粒贷消失了",
+      "sentence2": "如果微粒贷绑定卡丢了",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "你好，怎么我的额度从5000降到了3000。这是怎么回事",
+      "sentence2": "能不能申请降低额度",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "您好，我提前还款可以吗",
+      "sentence2": "借款提前还清还可以借第二次吗",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "什么银行",
+      "sentence2": "企鹅银行",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "开都不给我开放发什么消息阿",
+      "sentence2": "吹你妹垃圾没开你发毛的信息",
+      "label": 1,
+      "pred": 0,
+      "raw": "否"
+    },
+    {
+      "sentence1": "我要借钱但提示我没有满足微众银行审批要求",
+      "sentence2": "未完成审批是怎么回事",
+      "label": 0,
+      "pred": 0,
+      "raw": "否"
+    }
+  ]
+}
