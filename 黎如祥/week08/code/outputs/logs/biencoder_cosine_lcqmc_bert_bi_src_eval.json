@@ -1,0 +1,47 @@
+{
+  "method": "biencoder_cosine_lcqmc_bert_bi_src",
+  "argv": [
+    "biencoder\\evaluate.py",
+    "--ckpt",
+    "outputs\\checkpoints\\biencoder_cosine_lcqmc_bert_bi_best.pt",
+    "--data_dir",
+    "data\\lcqmc",
+    "--bert_path",
+    "D:\\Env\\models\\bert-base-chinese",
+    "--tag",
+    "lcqmc_bert_bi_src",
+    "--search_threshold"
+  ],
+  "args": {
+    "ckpt": "outputs\\checkpoints\\biencoder_cosine_lcqmc_bert_bi_best.pt",
+    "data_dir": "data\\lcqmc",
+    "bert_path": "D:\\Env\\models\\bert-base-chinese",
+    "batch_size": 64,
+    "max_length": 64,
+    "split": "validation",
+    "search_threshold": true,
+    "tag": "lcqmc_bert_bi_src"
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 16:08:22",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "runtime_s": 34.3,
+  "metrics": {
+    "accuracy": 0.733697,
+    "f1_weighted": 0.73348,
+    "f1_pos": 0.741109,
+    "auc": 0.810051,
+    "threshold": 0.88,
+    "n_samples": 8802
+  },
+  "split": "validation",
+  "ckpt": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\outputs\\checkpoints\\biencoder_cosine_lcqmc_bert_bi_best.pt",
+  "loss": "cosine",
+  "threshold_source": "searched_on_eval_set"
+}

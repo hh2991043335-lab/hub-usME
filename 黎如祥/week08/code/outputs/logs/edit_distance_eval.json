@@ -1,0 +1,44 @@
+{
+  "method": "edit_distance",
+  "argv": [
+    "baseline\\edit_distance.py"
+  ],
+  "args": {
+    "data_dir": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\afqmc",
+    "split": "validation",
+    "limit": 0
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 15:39:27",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "runtime_s": 2.34,
+  "metrics": {
+    "accuracy": 0.6373957367933272,
+    "f1": 0.625743052455248,
+    "f1_pos": 0.35357290375877737,
+    "threshold": 0.46
+  },
+  "primary_variant": "char_jaccard",
+  "variants": {
+    "levenshtein": {
+      "accuracy": 0.656858202038925,
+      "f1": 0.6210405273779497,
+      "f1_pos": 0.2786166585484657,
+      "threshold": 0.45
+    },
+    "char_jaccard": {
+      "accuracy": 0.6373957367933272,
+      "f1": 0.625743052455248,
+      "f1_pos": 0.35357290375877737,
+      "threshold": 0.46
+    }
+  },
+  "n_samples": 4316,
+  "split": "validation"
+}

@@ -1,0 +1,90 @@
+{
+  "method": "crossencoder_bq_bert_cross",
+  "argv": [
+    "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\crossencoder\\train.py",
+    "--data_dir",
+    "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\bq2afqmc",
+    "--bert_path",
+    "D:\\Env\\models\\bert-base-chinese",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--max_length",
+    "128",
+    "--seed",
+    "42",
+    "--tag",
+    "bq_bert_cross"
+  ],
+  "args": {
+    "bert_path": "D:\\Env\\models\\bert-base-chinese",
+    "data_dir": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\bq2afqmc",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "bq_bert_cross",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 16:36:52",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.598049,
+      "epoch_time_s": 49.6,
+      "val_acc": 0.465477,
+      "val_f1_weighted": 0.4485,
+      "val_f1_pos": 0.500541,
+      "train_acc": 0.6681,
+      "lr": 1.4799054373522459e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.471874,
+      "epoch_time_s": 50.7,
+      "val_acc": 0.413114,
+      "val_f1_weighted": 0.356051,
+      "val_f1_pos": 0.498912,
+      "train_acc": 0.7792,
+      "lr": 7.3995271867612296e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.399745,
+      "epoch_time_s": 49.5,
+      "val_acc": 0.411492,
+      "val_f1_weighted": 0.353526,
+      "val_f1_pos": 0.498222,
+      "train_acc": 0.8203,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 150.8,
+  "finished": true,
+  "train_elapsed_s": 149.8,
+  "best_epoch": 1,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.4485,
+  "ckpt": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\outputs\\checkpoints\\crossencoder_bq_bert_cross_best.pt",
+  "peak_gpu_mb": 1453.6
+}

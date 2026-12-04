@@ -1,0 +1,43 @@
+{
+  "method": "crossencoder_lcqmc_macbert_cross",
+  "argv": [
+    "crossencoder\\evaluate.py",
+    "--ckpt",
+    "outputs\\checkpoints\\crossencoder_lcqmc_macbert_cross_best.pt",
+    "--data_dir",
+    "data\\lcqmc2afqmc",
+    "--bert_path",
+    "D:\\Env\\models\\chinese-macbert-base",
+    "--tag",
+    "lcqmc_macbert_cross"
+  ],
+  "args": {
+    "ckpt": "outputs\\checkpoints\\crossencoder_lcqmc_macbert_cross_best.pt",
+    "data_dir": "data\\lcqmc2afqmc",
+    "bert_path": "D:\\Env\\models\\chinese-macbert-base",
+    "batch_size": 64,
+    "max_length": 128,
+    "split": "validation",
+    "tag": "lcqmc_macbert_cross"
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 16:39:07",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "runtime_s": 6.87,
+  "metrics": {
+    "accuracy": 0.680723,
+    "f1_weighted": 0.638996,
+    "f1_pos": 0.29478,
+    "auc": 0.621141,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\outputs\\checkpoints\\crossencoder_lcqmc_macbert_cross_best.pt",
+  "decision": "argmax"
+}

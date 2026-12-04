@@ -1,0 +1,36 @@
+{
+  "method": "bm25",
+  "argv": [
+    "baseline\\bm25.py"
+  ],
+  "args": {
+    "data_dir": "D:\\Study\\Ba_Dou_Xue_Yuan\\nlp_study\\黎如祥\\week08\\code\\data\\afqmc",
+    "split": "validation",
+    "k1": 1.5,
+    "b": 0.75,
+    "limit": 0
+  },
+  "env": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-02 15:39:21",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "transformers": "5.15.1"
+  },
+  "runtime_s": 2.96,
+  "metrics": {
+    "accuracy": 0.6306765523632993,
+    "f1": 0.6251921014683626,
+    "f1_pos": 0.3739198743126473,
+    "threshold": 30.5355308418751,
+    "score_min": 0.9354,
+    "score_max": 198.2693
+  },
+  "n_samples": 4316,
+  "split": "validation",
+  "k1": 1.5,
+  "b": 0.75,
+  "score_ms_per_pair": 0.015
+}
