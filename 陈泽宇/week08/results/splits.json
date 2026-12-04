@@ -1,0 +1,54 @@
+{
+  "train": {
+    "file": "lcqmc/train_sample_30k.jsonl",
+    "sha256": "16a6ea7a9e2238406cb49de4fce96c3e13c71b3f9b48ec0af1a12298be10779d",
+    "source_rows": 30000,
+    "rows": 29964,
+    "duplicate_rows_removed": 26,
+    "conflicting_rows_removed": 10,
+    "earlier_split_rows_removed": 0,
+    "labels": {
+      "1": 17496,
+      "0": 12468
+    }
+  },
+  "validation": {
+    "file": "lcqmc/validation.jsonl",
+    "sha256": "deb6b6790f523fa2857bd2ce7397d8b6dbe4b6d35957f9ed90f456097c43e9c6",
+    "source_rows": 8802,
+    "rows": 8751,
+    "duplicate_rows_removed": 6,
+    "conflicting_rows_removed": 0,
+    "earlier_split_rows_removed": 45,
+    "labels": {
+      "1": 4356,
+      "0": 4395
+    }
+  },
+  "test": {
+    "file": "lcqmc/test.jsonl",
+    "sha256": "b46772af90b3e55cec9a3ac85f8003f65bbed51043a6f7fd70c2ab35a7f47961",
+    "source_rows": 12500,
+    "rows": 12474,
+    "duplicate_rows_removed": 0,
+    "conflicting_rows_removed": 2,
+    "earlier_split_rows_removed": 24,
+    "labels": {
+      "0": 6241,
+      "1": 6233
+    }
+  },
+  "transfer": {
+    "file": "afqmc/validation.jsonl",
+    "sha256": "82521087378c74b5257a7ba3b00ae129cbaed5ff3c9966483157c5c9ac8dbd68",
+    "source_rows": 4316,
+    "rows": 4316,
+    "duplicate_rows_removed": 0,
+    "conflicting_rows_removed": 0,
+    "earlier_split_rows_removed": 0,
+    "labels": {
+      "0": 2978,
+      "1": 1338
+    }
+  }
+}

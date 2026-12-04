@@ -1,0 +1,110 @@
+[
+  {
+    "case": "bi_only_correct",
+    "source_line": 15,
+    "sentence1": "世界杯哪位球员进球最多",
+    "sentence2": "世界杯单界进球最多是哪位球员",
+    "label": 0,
+    "bi": 0.5039457678794861,
+    "cross": 0.8587185740470886
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 22,
+    "sentence1": "淘宝上怎么用信用卡分期付款",
+    "sentence2": "淘宝怎么分期付款，没有信用卡",
+    "label": 0,
+    "bi": 0.3022539019584656,
+    "cross": 0.6874726414680481
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 77,
+    "sentence1": "怎样证明我们都还活着，",
+    "sentence2": "怎样能证明自己还活着，毫无存在感。",
+    "label": 1,
+    "bi": 0.8570839166641235,
+    "cross": 0.18772760033607483
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 148,
+    "sentence1": "现在有什么新电影",
+    "sentence2": "现在都有什么电影看？",
+    "label": 1,
+    "bi": 0.992117166519165,
+    "cross": 0.42369645833969116
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 1,
+    "sentence1": "谁有狂三这张高清的",
+    "sentence2": "这张高清图，谁有",
+    "label": 0,
+    "bi": 0.8331663608551025,
+    "cross": 0.408040851354599
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 5,
+    "sentence1": "请问晶达电子厂现在的工资待遇怎么样要求有哪些",
+    "sentence2": "三星电子厂工资待遇怎么样啊",
+    "label": 0,
+    "bi": 0.800288736820221,
+    "cross": 0.006903838831931353
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 99,
+    "sentence1": "记忆枕头哪个牌子好",
+    "sentence2": "哪个牌子的记忆棉枕头好啊",
+    "label": 1,
+    "bi": 0.611694872379303,
+    "cross": 0.8683809638023376
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 103,
+    "sentence1": "魔兽世界铁矿哪里多?",
+    "sentence2": "魔兽世界-魔铁矿石哪里多",
+    "label": 1,
+    "bi": 0.6614053249359131,
+    "cross": 0.9842154383659363
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 13,
+    "sentence1": "心各有所属是什么意思？",
+    "sentence2": "心有所属是什么意思?",
+    "label": 0,
+    "bi": 0.9486499428749084,
+    "cross": 0.894789457321167
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 25,
+    "sentence1": "叔叔是什么人",
+    "sentence2": "我是叔叔的什么人",
+    "label": 0,
+    "bi": 0.9874533414840698,
+    "cross": 0.7914988994598389
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 24,
+    "sentence1": "《校花的贴身高手》中的林逸",
+    "sentence2": "校花贴身高手",
+    "label": 1,
+    "bi": 0.5981315970420837,
+    "cross": 0.39140594005584717
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 174,
+    "sentence1": "谁能帮我写一篇两分钟的英语演讲稿.",
+    "sentence2": "有没有朋友能帮我写一篇英语演讲稿",
+    "label": 1,
+    "bi": 0.2644721567630768,
+    "cross": 0.5063472986221313
+  }
+]

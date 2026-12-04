@@ -1,0 +1,110 @@
+[
+  {
+    "case": "bi_only_correct",
+    "source_line": 144,
+    "sentence1": "使用花呗人脸识别不了怎么办",
+    "sentence2": "花呗要人脸识别 识别不了怎么回事",
+    "label": 0,
+    "bi": 0.617094099521637,
+    "cross": 0.851952850818634
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 211,
+    "sentence1": "借呗还款转不到余额宝，里面怎么办",
+    "sentence2": "借呗还钱，余额宝转入不进去怎么办",
+    "label": 0,
+    "bi": 0.4718013107776642,
+    "cross": 0.7065955400466919
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 11,
+    "sentence1": "花呗收款额度限制",
+    "sentence2": "收钱码，对花呗支付的金额有限制吗",
+    "label": 1,
+    "bi": 0.7451860904693604,
+    "cross": 0.0838903859257698
+  },
+  {
+    "case": "bi_only_correct",
+    "source_line": 13,
+    "sentence1": "我的账号是新号，为什么花呗是以前的号码",
+    "sentence2": "花呗号吗是以前的号码",
+    "label": 1,
+    "bi": 0.9377957582473755,
+    "cross": 0.07751765847206116
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 4,
+    "sentence1": "为什么有花呗额度不能分期付款",
+    "sentence2": "花呗分期额度不足",
+    "label": 0,
+    "bi": 0.8061323165893555,
+    "cross": 0.21272224187850952
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 9,
+    "sentence1": "花呗咋扫不上",
+    "sentence2": "花呗扫一扫不能付钱",
+    "label": 0,
+    "bi": 0.8011101484298706,
+    "cross": 0.030444350093603134
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 37,
+    "sentence1": "订单退款成功了，为什么仍然要还花呗",
+    "sentence2": "退款到了花呗，为什么还要还款",
+    "label": 1,
+    "bi": 0.6434729099273682,
+    "cross": 0.5651787519454956
+  },
+  {
+    "case": "cross_only_correct",
+    "source_line": 563,
+    "sentence1": "花呗分期，提前还清，还会收手续费吗",
+    "sentence2": "花呗分期提前还清，手续费计算",
+    "label": 1,
+    "bi": 0.4426775872707367,
+    "cross": 0.777637779712677
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 30,
+    "sentence1": "怎么用蚂蚁借呗",
+    "sentence2": "怎么样才可以用借呗",
+    "label": 0,
+    "bi": 0.9543916583061218,
+    "cross": 0.5580862164497375
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 61,
+    "sentence1": "*** 花呗返现",
+    "sentence2": "***月份，花呗返现",
+    "label": 0,
+    "bi": 0.9832223057746887,
+    "cross": 0.5649987459182739
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 3,
+    "sentence1": "我的蚂蚁花呗支付金额怎么会有限制",
+    "sentence2": "我到支付宝实体店消费用花呗支付受金额限制",
+    "label": 1,
+    "bi": 0.5112625360488892,
+    "cross": 0.024237634614109993
+  },
+  {
+    "case": "both_wrong",
+    "source_line": 6,
+    "sentence1": "为什么这个订单不可以花呗支付",
+    "sentence2": "为什么支付时没有出现用花呗支付",
+    "label": 1,
+    "bi": 0.22750400006771088,
+    "cross": 0.0120537793263793
+  }
+]
